@@ -1,0 +1,36 @@
+#header{
+  position:fixed; top:0; left:0; right:0; z-index:1030;
+  background:transparent !important;
+  transition:background-color .25s ease, box-shadow .25s ease;
+  box-shadow:none; backdrop-filter:none;
+}
+#header.scrolled{
+  background:#355592 !important;
+  box-shadow:0 6px 18px rgba(0,0,0,.15);
+  backdrop-filter:blur(6px);
+}
+#header .navbar-brand img{ height:52px }
+
+/* Nav links underline hover/active */
+#navHome,#navClasses,#navTrainer,#navContact{
+  color:#fff; background:transparent !important; position:relative;
+}
+#navHome:hover,#navClasses:hover,#navTrainer:hover,#navContact:hover,
+.nav-pills .nav-link.active#navHome,
+.nav-pills .nav-link.active#navClasses,
+.nav-pills .nav-link.active#navTrainer,
+.nav-pills .nav-link.active#navContact{
+  color:#fff; background:transparent !important;
+}
+#navHome::after,#navClasses::after,#navTrainer::after,#navContact::after{
+  content:""; position:absolute; left:0; bottom:-6px; width:0; height:2px; background:#fff; opacity:.9; transition:width .2s ease;
+}
+#navHome:hover::after,#navClasses:hover::after,#navTrainer:hover::after,#navContact:hover::after,
+.nav-pills .nav-link.active#navHome::after,
+.nav-pills .nav-link.active#navClasses::after,
+.nav-pills .nav-link.active#navTrainer::after,
+.nav-pills .nav-link.active#navContact::after{ width:100% }
+
+/* JOIN US button */
+#navJoin.join-btn{ background: var(--accent); color:#fff !important; border-radius:.4rem }
+#navJoin.join-btn:hover{ filter: brightness(0.95) }

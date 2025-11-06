@@ -1,0 +1,24 @@
+:root{
+  --brand:#355592;
+  --accent:#ff9215;
+  --ink:#0a121c;
+  --soft:#eef3ff;
+}
+body{ margin:0 }
+body.scrolled{ padding-top:72px }
+
+/* Utilities */
+.section-title{ color: var(--brand) }
+.custom-line{ width:80px; height:8px; background:var(--accent); border-radius:4px; margin:20px auto } /* classes line */
+.btn-brand{ background-color: var(--brand); color:#fff }
+
+/* Pills - Classes */
+.nav-pills .nav-link{ background:var(--brand); color:#fff; border-radius:.5rem }
+.nav-pills .nav-link.active{ background:var(--accent) }
+
+/* MOBILE: classes tabs iki sütun */
+@media (max-width:576px){
+  #classesTabs{ display:flex; flex-wrap:wrap; justify-content:center }
+  #classesTabs .nav-item{ flex:0 0 50%; max-width:50%; margin:0 !important; padding:.25rem .4rem }
+  #classesTabs .nav-link{ display:block; width:100%; text-align:center }
+}

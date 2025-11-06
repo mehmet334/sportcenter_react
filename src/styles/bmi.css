@@ -1,0 +1,8 @@
+.bmi-scale{
+  position:relative; width:100%; height:10px; background:#eee; border-radius:10px; margin-top:8px;
+}
+.bmi-arrow{
+  position:absolute; bottom:14px; left:0; width:0; height:0;
+  border-left:10px solid transparent; border-right:10px solid transparent;
+  border-bottom:14px solid #e40000; transform:translateX(-50%); z-index:2;
+}

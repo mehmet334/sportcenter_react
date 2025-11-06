@@ -1,0 +1,4 @@
+.footer{ background:#2f4e8a; color:#fff }
+.footer a{ color:#ddd; display:block }
+.footer a:hover{ color:var(--accent) }
+.logo-text{ font-weight:500; font-size:20px; display:flex; align-items:center }
